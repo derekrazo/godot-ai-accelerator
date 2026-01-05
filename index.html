@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Godot AI Accelerator — From Idea to Released Game, Faster</title>
+    <meta name="description" content="Stop debugging AI code and start designing your game. Context files, templates, and training that make AI actually understand Godot 4.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">Godot AI Accelerator</span>
+            </div>
+            <a href="#pricing" class="nav-cta">Get Access</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Dream-First -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-eyebrow">🎮 For Godot 4 Developers</span>
+
+            <h1 class="hero-title">
+                Focus on Your Game,<br>
+                <span class="highlight">Not Your Code</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                AI can build your game faster — but only if it understands Godot. We give it the context, templates, and patterns it needs so you can spend time designing, not debugging.
+            </p>
+
+            <div class="hero-cta">
+                <a href="#pricing" class="btn btn-primary btn-large">Start Building Faster →</a>
+                <span class="hero-price">Starting at $49 · One-time purchase</span>
+            </div>
+
+            <div class="trust-bar">
+                <div class="trust-items">
+                    <div class="trust-item">
+                        <span class="icon">✓</span>
+                        <span>Updated for Godot 4.4</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="icon">✓</span>
+                        <span>Works with Claude, Cursor, Copilot</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="icon">✓</span>
+                        <span>30-day money-back guarantee</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section - Brief & Emotional -->
+    <section class="section problem-section">
+        <div class="container">
+            <div class="problem-content fade-in">
+                <h2 class="problem-title">You have a game to build.<br>AI should help — not slow you down.</h2>
+                <p class="problem-text">
+                    <strong>The dream:</strong> Describe what you want, get working code, iterate fast.
+                </p>
+                <p class="problem-text">
+                    <strong>The reality:</strong> AI generates broken GDScript. Mixes up Godot 3 and 4. Hallucinates functions. You spend more time fixing AI output than you would writing it yourself.
+                </p>
+                <p class="problem-highlight">What if your AI actually understood Godot?</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Challenges - High-Level Game Dev Focus -->
+    <section class="section challenges-section">
+        <div class="container">
+            <div class="challenges-header">
+                <span class="section-eyebrow fade-in">The Problem</span>
+                <h2 class="section-title fade-in">AI struggles with real game development</h2>
+                <p class="section-subtitle fade-in">It's not just syntax errors. AI doesn't understand how to build games the Godot way.</p>
+            </div>
+
+            <div class="challenges-grid">
+                <div class="challenge-card fade-in">
+                    <span class="challenge-icon">🎨</span>
+                    <h3 class="challenge-title">UI Systems</h3>
+                    <p class="challenge-desc">Menus, HUDs, and responsive layouts that work across scenes</p>
+                </div>
+
+                <div class="challenge-card fade-in">
+                    <span class="challenge-icon">🎬</span>
+                    <h3 class="challenge-title">Animations</h3>
+                    <p class="challenge-desc">State-driven animation trees, blending, and procedural motion</p>
+                </div>
+
+                <div class="challenge-card fade-in">
+                    <span class="challenge-icon">✨</span>
+                    <h3 class="challenge-title">Shaders</h3>
+                    <p class="challenge-desc">Visual effects, post-processing, and Godot's shader language</p>
+                </div>
+
+                <div class="challenge-card fade-in">
+                    <span class="challenge-icon">🎮</span>
+                    <h3 class="challenge-title">Game State</h3>
+                    <p class="challenge-desc">Scene management, loading, saving, and state machines</p>
+                </div>
+
+                <div class="challenge-card fade-in">
+                    <span class="challenge-icon">🏃</span>
+                    <h3 class="challenge-title">Player Controllers</h3>
+                    <p class="challenge-desc">Movement systems for platformers, top-down, first-person, and more</p>
+                </div>
+
+                <div class="challenge-card fade-in">
+                    <span class="challenge-icon">🔊</span>
+                    <h3 class="challenge-title">Audio Systems</h3>
+                    <p class="challenge-desc">Music, SFX, crossfading, and bus management without editor bloat</p>
+                </div>
+
+                <div class="challenge-card fade-in">
+                    <span class="challenge-icon">⚖️</span>
+                    <h3 class="challenge-title">Game Balance</h3>
+                    <p class="challenge-desc">Stats, progression, difficulty curves, and tuning systems</p>
+                </div>
+
+                <div class="challenge-card fade-in">
+                    <span class="challenge-icon">🧱</span>
+                    <h3 class="challenge-title">Helper Systems</h3>
+                    <p class="challenge-desc">Reusable utilities, object pools, timers, and common patterns</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Overview - Three Pillars -->
+    <section class="section solution-section">
+        <div class="container">
+            <div class="solution-header">
+                <h2 class="section-title fade-in">Everything you need to ship faster</h2>
+                <p class="section-subtitle fade-in">Three components working together: context that fixes AI, code that's ready to use, and training that builds real skills.</p>
+            </div>
+
+            <div class="solution-grid">
+                <div class="solution-card fade-in">
+                    <div class="solution-icon">🧠</div>
+                    <h3 class="solution-title">AI Context System</h3>
+                    <p class="solution-desc">Drop a file into your project and AI instantly understands Godot 4. No more version confusion, no more hallucinated functions.</p>
+                    <div class="solution-features">
+                        <div class="solution-feature">
+                            <span class="check">✓</span>
+                            <span>2,000+ lines of Godot 4 patterns</span>
+                        </div>
+                        <div class="solution-feature">
+                            <span class="check">✓</span>
+                            <span>Anti-pattern corrections</span>
+                        </div>
+                        <div class="solution-feature">
+                            <span class="check">✓</span>
+                            <span>Updated with every Godot release</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="solution-card fade-in">
+                    <span class="solution-card-badge">Core</span>
+                    <div class="solution-icon">📦</div>
+                    <h3 class="solution-title">Template Library</h3>
+                    <p class="solution-desc">Production-ready systems that skip weeks of boilerplate. When AI sees clean code in your project, it writes better code to match.</p>
+                    <div class="solution-features">
+                        <div class="solution-feature">
+                            <span class="check">✓</span>
+                            <span>6+ battle-tested systems</span>
+                        </div>
+                        <div class="solution-feature">
+                            <span class="check">✓</span>
+                            <span>Typed GDScript, fully documented</span>
+                        </div>
+                        <div class="solution-feature">
+                            <span class="check">✓</span>
+                            <span>Modular — use what you need</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="solution-card fade-in">
+                    <div class="solution-icon">🎓</div>
+                    <h3 class="solution-title">Video Training</h3>
+                    <p class="solution-desc">Learn AI-assisted game development the right way. Build real skills so you can debug, extend, and ship with confidence.</p>
+                    <div class="solution-features">
+                        <div class="solution-feature">
+                            <span class="check">✓</span>
+                            <span>Complete course, not just prompts</span>
+                        </div>
+                        <div class="solution-feature">
+                            <span class="check">✓</span>
+                            <span>When to use AI vs. code manually</span>
+                        </div>
+                        <div class="solution-feature">
+                            <span class="check">✓</span>
+                            <span>Prompt playbook with 50+ examples</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Section - Featured & Expanded -->
+    <section class="section course-section">
+        <div class="container course-container">
+            <span class="course-badge fade-in">🎓 Included in Pro & Premium</span>
+
+            <div class="course-header fade-in">
+                <h2 class="section-title">Learn AI-Assisted Game Development</h2>
+                <p class="section-subtitle">Stop copying code you don't understand. Learn <em>how</em> to work with AI — when it helps, when it hurts, and how to get results that actually ship.</p>
+            </div>
+
+            <div class="course-content">
+                <div class="course-modules">
+                    <div class="course-module fade-in">
+                        <span class="module-number">01</span>
+                        <div class="module-content">
+                            <h4 class="module-title">AI Foundations</h4>
+                            <p class="module-desc">How AI code generation actually works and why context matters</p>
+                        </div>
+                    </div>
+
+                    <div class="course-module fade-in">
+                        <span class="module-number">02</span>
+                        <div class="module-content">
+                            <h4 class="module-title">Project Setup</h4>
+                            <p class="module-desc">Configuring your workspace for maximum AI effectiveness</p>
+                        </div>
+                    </div>
+
+                    <div class="course-module fade-in">
+                        <span class="module-number">03</span>
+                        <div class="module-content">
+                            <h4 class="module-title">Prompting for Games</h4>
+                            <p class="module-desc">Strategies that work for game logic, not just web apps</p>
+                        </div>
+                    </div>
+
+                    <div class="course-module fade-in">
+                        <span class="module-number">04</span>
+                        <div class="module-content">
+                            <h4 class="module-title">Building Core Systems</h4>
+                            <p class="module-desc">Player controllers, UI, audio, and state with AI assistance</p>
+                        </div>
+                    </div>
+
+                    <div class="course-module fade-in">
+                        <span class="module-number">05</span>
+                        <div class="module-content">
+                            <h4 class="module-title">Debugging AI Output</h4>
+                            <p class="module-desc">Finding and fixing problems when things go wrong</p>
+                        </div>
+                    </div>
+
+                    <div class="course-module fade-in">
+                        <span class="module-number">06</span>
+                        <div class="module-content">
+                            <h4 class="module-title">Shipping Your Game</h4>
+                            <p class="module-desc">Polish, optimization, and getting to the finish line</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-outcomes fade-in">
+                    <h3 class="outcomes-title"><span class="icon">🎯</span> What you'll be able to do</h3>
+                    <div class="outcomes-list">
+                        <div class="outcome-item">
+                            <span class="check">✓</span>
+                            <span>Build game features 3-5x faster with AI that actually works</span>
+                        </div>
+                        <div class="outcome-item">
+                            <span class="check">✓</span>
+                            <span>Know when to use AI and when to write code yourself</span>
+                        </div>
+                        <div class="outcome-item">
+                            <span class="check">✓</span>
+                            <span>Debug AI-generated code confidently — no "mystery code"</span>
+                        </div>
+                        <div class="outcome-item">
+                            <span class="check">✓</span>
+                            <span>Prompt effectively for game-specific patterns, not generic scripts</span>
+                        </div>
+                        <div class="outcome-item">
+                            <span class="check">✓</span>
+                            <span>Ship games you actually understand and can maintain</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Templates Showcase -->
+    <section class="section templates-section">
+        <div class="container">
+            <div class="templates-header">
+                <span class="section-eyebrow fade-in">Production Ready</span>
+                <h2 class="section-title fade-in">Skip the boring parts</h2>
+                <p class="section-subtitle fade-in">Every game needs core systems. Start with battle-tested code so you can focus on what makes your game unique.</p>
+            </div>
+
+            <div class="templates-grid">
+                <div class="template-card fade-in">
+                    <div class="template-icon">🔄</div>
+                    <h3 class="template-title">State Machine</h3>
+                    <p class="template-desc">Hierarchical states, clean transitions, animation integration. The foundation for player controllers, AI, and game flow.</p>
+                    <span class="template-tag">Core System</span>
+                </div>
+
+                <div class="template-card fade-in">
+                    <div class="template-icon">💾</div>
+                    <h3 class="template-title">Save/Load System</h3>
+                    <p class="template-desc">Resource-based persistence that handles complex data, migrations, and multiple save slots gracefully.</p>
+                    <span class="template-tag">Essential</span>
+                </div>
+
+                <div class="template-card fade-in">
+                    <div class="template-icon">🎬</div>
+                    <h3 class="template-title">Scene Manager</h3>
+                    <p class="template-desc">Async loading, smooth transitions, loading screens, and scene state management in one clean system.</p>
+                    <span class="template-tag">Core System</span>
+                </div>
+
+                <div class="template-card fade-in">
+                    <div class="template-icon">🔊</div>
+                    <h3 class="template-title">Audio Manager</h3>
+                    <p class="template-desc">Play music and SFX without editor bloat. Pooling, crossfade, bus management — code-first audio.</p>
+                    <span class="template-tag">Essential</span>
+                </div>
+
+                <div class="template-card fade-in">
+                    <div class="template-icon">🎮</div>
+                    <h3 class="template-title">Input System</h3>
+                    <p class="template-desc">Rebindable controls, multiple devices, action mapping. Works with keyboard, gamepad, and touch.</p>
+                    <span class="template-tag">Core System</span>
+                </div>
+
+                <div class="template-card fade-in">
+                    <div class="template-icon">📱</div>
+                    <h3 class="template-title">UI Framework</h3>
+                    <p class="template-desc">Menus, settings, responsive layouts. Patterns that scale from prototype to polished game.</p>
+                    <span class="template-tag">Essential</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="section demo-section">
+        <div class="container container-narrow">
+            <div class="demo-header">
+                <h2 class="section-title fade-in">See the difference</h2>
+                <p class="section-subtitle fade-in">With the right context, AI writes code that actually works.</p>
+            </div>
+
+            <div class="demo-window fade-in">
+                <div class="demo-window-header">
+                    <div class="window-dots">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                    </div>
+                    <span class="window-title">AI Chat with Context</span>
+                </div>
+                <div class="demo-body">
+                    <div class="demo-message demo-user">
+                        <span class="demo-role">You</span>
+                        <p class="demo-text" id="typing-prompt"></p>
+                        <span class="typing-cursor" id="prompt-cursor">|</span>
+                    </div>
+                    <div class="demo-message demo-ai" id="ai-response">
+                        <span class="demo-role">Claude</span>
+                        <div class="demo-code-result">
+                            <pre><code><span class="code-keyword">class_name</span> MainMenu <span class="code-keyword">extends</span> <span class="code-type">Control</span>
+
+<span class="code-decorator">@onready</span> <span class="code-keyword">var</span> play_btn := $VBox/PlayButton
+<span class="code-decorator">@onready</span> <span class="code-keyword">var</span> settings_btn := $VBox/SettingsButton
+
+<span class="code-keyword">func</span> <span class="code-function">_ready</span>() -> <span class="code-type">void</span>:
+    play_btn.pressed.connect(_on_play)
+    settings_btn.pressed.connect(_on_settings)
+    play_btn.grab_focus()  <span class="code-comment"># Controller support</span>
+
+<span class="code-keyword">func</span> <span class="code-function">_on_play</span>() -> <span class="code-type">void</span>:
+    SceneManager.change_scene(<span class="code-string">"res://game.tscn"</span>)</code></pre>
+                        </div>
+                        <p class="demo-note">✓ Correct Godot 4 syntax · ✓ Uses your SceneManager · ✓ Controller-ready</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Stack -->
+    <section class="section value-stack-section">
+        <div class="container container-narrow">
+            <div class="value-stack-header">
+                <h2 class="section-title fade-in">What you'd pay separately</h2>
+                <p class="section-subtitle fade-in">Each component has real market value. Here's what they'd cost individually.</p>
+            </div>
+
+            <div class="value-stack-list fade-in">
+                <div class="value-item">
+                    <div class="value-item-content">
+                        <span class="value-item-name">AI Context System</span>
+                        <span class="value-item-context">100+ hours of research and documentation</span>
+                    </div>
+                    <span class="value-item-price">$149</span>
+                </div>
+
+                <div class="value-item">
+                    <div class="value-item-content">
+                        <span class="value-item-name">Template Library</span>
+                        <span class="value-item-context">6+ production systems — similar packs sell for $200-400</span>
+                    </div>
+                    <span class="value-item-price">$297</span>
+                </div>
+
+                <div class="value-item">
+                    <div class="value-item-content">
+                        <span class="value-item-name">Video Course + Prompt Playbook</span>
+                        <span class="value-item-context">Comparable courses on Udemy/Skillshare</span>
+                    </div>
+                    <span class="value-item-price">$197</span>
+                </div>
+
+                <div class="value-item">
+                    <div class="value-item-content">
+                        <span class="value-item-name">Community + Lifetime Updates</span>
+                        <span class="value-item-context">Ongoing support and every future Godot release</span>
+                    </div>
+                    <span class="value-item-price">$97</span>
+                </div>
+
+                <div class="value-total">
+                    <div class="value-total-row">
+                        <span class="value-total-label">If purchased separately:</span>
+                        <span class="value-total-original">$740</span>
+                    </div>
+                    <div class="value-total-row value-total-actual">
+                        <span class="value-total-label">Pro tier price:</span>
+                        <span class="value-total-price">$149</span>
+                    </div>
+                </div>
+            </div>
+
+            <p class="value-stack-note fade-in">One purchase. Everything included. No upsells, no subscriptions.</p>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing-section" id="pricing">
+        <div class="container">
+            <div class="pricing-header">
+                <h2 class="section-title fade-in">Choose your tier</h2>
+                <p class="section-subtitle fade-in">One-time purchase. Lifetime access. No subscriptions.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Starter Tier -->
+                <div class="pricing-card fade-in">
+                    <div class="pricing-card-header">
+                        <h3 class="pricing-name">Starter</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">$49</span>
+                        </div>
+                        <p class="pricing-desc">Just the context files</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>AI context file system</li>
+                        <li>Anti-pattern documentation</li>
+                        <li>Community access</li>
+                        <li>Lifetime updates</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary btn-full">Get Starter</a>
+                </div>
+
+                <!-- Pro Tier (Featured) -->
+                <div class="pricing-card pricing-featured fade-in">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-card-header">
+                        <h3 class="pricing-name">Pro</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">$149</span>
+                        </div>
+                        <p class="pricing-desc">Everything you need to ship</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><strong>Everything in Starter, plus:</strong></li>
+                        <li>Full template library (6+ systems)</li>
+                        <li>Complete video course</li>
+                        <li>Prompt playbook (50+ prompts)</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-full">Get Pro</a>
+                </div>
+
+                <!-- Premium Tier -->
+                <div class="pricing-card fade-in">
+                    <div class="pricing-card-header">
+                        <h3 class="pricing-name">Premium</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">$349</span>
+                        </div>
+                        <p class="pricing-desc">Hands-on guidance</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><strong>Everything in Pro, plus:</strong></li>
+                        <li>Monthly live Q&A sessions</li>
+                        <li>2x 1-on-1 office hours</li>
+                        <li>Priority support (24hr)</li>
+                        <li>UI template pack</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary btn-full">Get Premium</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee Section -->
+    <section class="section guarantee-section">
+        <div class="container container-narrow">
+            <div class="guarantee-card fade-in">
+                <span class="guarantee-icon">🛡️</span>
+                <h2 class="guarantee-title">30-day money-back guarantee</h2>
+                <p class="guarantee-text">Try it for 30 days. If it doesn't help you build faster, email us for a full refund. No questions asked.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section">
+        <div class="container container-narrow">
+            <div class="faq-header">
+                <h2 class="section-title fade-in">Frequently asked questions</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        Do I need to know how to code?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Some coding knowledge helps, but the templates work out of the box and the training starts from basics. You'll learn what you need as you go — that's the whole point.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        What AI tools does this work with?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Claude, Cursor, GitHub Copilot, ChatGPT — any tool that accepts context files or system prompts. The context files are in standard markdown format that works everywhere.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        What happens when Godot 5 comes out?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You get updated templates and context files free. Lifetime updates means lifetime — we're committed to keeping this current with every major Godot release.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        What if it doesn't work for me?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>30-day refund, no questions asked. If it doesn't help you build faster, you get your money back. We want you to succeed, not feel stuck with something that doesn't fit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="section final-cta-section">
+        <div class="container container-narrow">
+            <div class="final-cta-content">
+                <h2 class="final-cta-title fade-in">Ready to ship your game?</h2>
+                <p class="final-cta-text fade-in">Stop debugging AI code. Start focusing on what matters — making your game great.</p>
+                <a href="#pricing" class="btn btn-primary btn-large fade-in">Get Instant Access →</a>
+                <p class="final-cta-subtext fade-in">30-day guarantee · Lifetime updates · Instant access</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">© 2026 Godot AI Accelerator. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
